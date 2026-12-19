@@ -106,7 +106,7 @@ This repository follows the open [Agent Skills specification](https://agentskill
 
 ```bash
 mkdir -p .agents/skills
-git clone https://github.com/Lambenthan/mixed-methods-instrument-design.git \
+git clone https://github.com/fishball0703/mixed-methods-instrument-design.git \
   .agents/skills/mixed-methods-instrument-design
 ```
 
@@ -114,7 +114,7 @@ git clone https://github.com/Lambenthan/mixed-methods-instrument-design.git \
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone https://github.com/Lambenthan/mixed-methods-instrument-design.git \
+git clone https://github.com/fishball0703/mixed-methods-instrument-design.git \
   ~/.agents/skills/mixed-methods-instrument-design
 ```
 
